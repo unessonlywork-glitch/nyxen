@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.nyxen/
+.mytool/
+*.db
+*.session
+*.jsonl
+instagram_session.json
+.env
+MyToolQR/
